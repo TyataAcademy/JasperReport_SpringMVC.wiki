@@ -8,4 +8,4 @@ Below are some bullet points.
 - Setup JasperReports
 - Log4j setup
 - Spring Security setup
-- Auto Complete Search
+- Auto Complete Search (link: http://jsfiddle.net/e6220t92/2/)
